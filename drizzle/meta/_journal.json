@@ -8,6 +8,13 @@
       "when": 1762428071306,
       "tag": "0000_magical_leo",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1762487796650,
+      "tag": "0001_minor_kylun",
+      "breakpoints": true
     }
   ]
 }
